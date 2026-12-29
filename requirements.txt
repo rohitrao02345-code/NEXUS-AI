@@ -1,0 +1,33 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Frontend
+streamlit
+
+# Data Analysis
+pandas
+numpy
+openpyxl
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+plotly
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# AI and Configuration
+python-dotenv
+pydantic
+requests
+
+# Testing
+pytest
+
+# Optional hybrid AI layer
+openai
