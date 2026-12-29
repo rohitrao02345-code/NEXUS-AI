@@ -31,3 +31,5 @@ pytest
 
 # Optional hybrid AI layer
 openai
+
+python-multipart
