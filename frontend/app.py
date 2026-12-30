@@ -7,7 +7,7 @@ from io import BytesIO
 
 # ---------------- CONFIGURATION ----------------
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://nexus-ai-f58q.onrender.com"
 
 st.set_page_config(
     page_title="NEXUS AI",
@@ -959,3 +959,4 @@ else:
                 "NEXUS AI | Ask questions. Discover insights. "
                 "Make better decisions."
             )
+
